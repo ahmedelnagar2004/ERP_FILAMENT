@@ -1,0 +1,11 @@
+{
+    "name": "ActivityLogs",
+    "alias": "activitylogs",
+    "description": "",
+    "keywords": [],
+    "priority": 10,
+    "providers": [
+        "Modules\\ActivityLogs\\Providers\\ActivityLogsServiceProvider"
+    ],
+    "files": []
+}

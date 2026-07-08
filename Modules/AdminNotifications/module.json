@@ -1,0 +1,11 @@
+{
+    "name": "AdminNotifications",
+    "alias": "adminnotifications",
+    "description": "",
+    "keywords": [],
+    "priority": 10,
+    "providers": [
+        "Modules\\AdminNotifications\\Providers\\AdminNotificationsServiceProvider"
+    ],
+    "files": []
+}

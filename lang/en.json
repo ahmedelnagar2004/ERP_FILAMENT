@@ -1,0 +1,19 @@
+{
+    "Registered successfully.": "Registered successfully.",
+    "Logged in successfully.": "Logged in successfully.",
+    "Logged out successfully.": "Logged out successfully.",
+    "Invalid credentials.": "Invalid credentials.",
+    "Invalid or expired code.": "Invalid or expired code.",
+    "Phone verified successfully.": "Phone verified successfully.",
+    "Added to favorites.": "Added to favorites.",
+    "Removed from favorites.": "Removed from favorites.",
+    "Notification marked as read.": "Notification marked as read.",
+    "Device registered.": "Device registered.",
+    "Device unregistered.": "Device unregistered.",
+    "Your verification code is :code. It expires in :minutes minutes.": "Your verification code is :code. It expires in :minutes minutes.",
+    "AboutUs": "About Us",
+    "PrivacyPolicy": "Privacy Policy",
+    "TermsAndConditions": "Terms & Conditions",
+    "Faq": "FAQ",
+    "ContactUs": "Contact Us"
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Admins",
+    "alias": "admins",
+    "description": "",
+    "keywords": [],
+    "priority": 10,
+    "providers": [
+        "Modules\\Admins\\Providers\\AdminsServiceProvider"
+    ],
+    "files": []
+}

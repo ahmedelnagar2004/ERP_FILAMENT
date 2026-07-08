@@ -1,0 +1,12 @@
+{
+    "Admins": true,
+    "Users": true,
+    "AdminNotifications": true,
+    "UserNotifications": true,
+    "Favorites": true,
+    "Payments": true,
+    "Settings": true,
+    "Core": true,
+    "ActivityLogs": true,
+    "Pages": true
+}

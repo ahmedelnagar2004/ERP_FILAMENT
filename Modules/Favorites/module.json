@@ -1,0 +1,11 @@
+{
+    "name": "Favorites",
+    "alias": "favorites",
+    "description": "",
+    "keywords": [],
+    "priority": 10,
+    "providers": [
+        "Modules\\Favorites\\Providers\\FavoritesServiceProvider"
+    ],
+    "files": []
+}
